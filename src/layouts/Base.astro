@@ -12,6 +12,11 @@ const {
   descripcion = "Analizamos cómo trabaja tu despacho laboral, formamos a tu equipo e implementamos IA adaptada, también en local para controlar tu información.",
   sinIndexar = false,
 } = Astro.props;
+
+// Direcciones absolutas para Open Graph, sobre el dominio de site.
+const base = Astro.site ?? Astro.url;
+const urlPagina = new URL(Astro.url.pathname, base).href;
+const imagenCompartir = new URL("/img/og-inteliaxencia.png", base).href;
 ---
 
 <!doctype html>
@@ -24,6 +29,15 @@ const {
     {sinIndexar && <meta name="robots" content="noindex" />}
     <meta property="og:title" content={titulo} />
     <meta property="og:description" content={descripcion} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={urlPagina} />
+    <meta property="og:image" content={imagenCompartir} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627" />
+    <meta
+      property="og:image:alt"
+      content="Logotipo de iAx y el texto «Recupera tiempo para ejercer el Derecho Laboral» sobre fondo índigo"
+    />
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
