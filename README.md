@@ -22,6 +22,12 @@ Empieza por CONTRIBUTING.md. La guía de instalación está en docs/guia-instala
 - **docs/politica-git.md**: el porqué de las reglas de Git.
 - **docs/decisiones-reversibles.md**: qué decisiones pueden cambiar y qué las cambiaría.
 
+## IA Legal Local: Plataforma de Inteligencia Artificial Confidencial para Despachos de Abogados
+
+Proyecto desarrollado por inteliAxencia, cofinanciado por el Ayuntamiento de Gijón a través de Gijón Impulsa en el marco del programa Incentivos Impulsa - Subvenciones al Emprendimiento, Innovación y Crecimiento Empresarial 2026 (Línea I, Aceleración de proyectos).
+
+![Gijón Futuro 2024/2027 e Impulsa. Entidades del programa: Ayuntamiento de Gijón/Xixón, CCOO, FADE y UGT Asturias.](public/img/gijon-impulsa-logos.webp)
+
 ## Licencia
 
 Sin licencia de código abierto: se aplica el copyright por defecto, todos los derechos reservados.
