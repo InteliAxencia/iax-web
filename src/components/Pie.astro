@@ -12,6 +12,15 @@ const legales = [
   { href: "/privacidad", texto: "Privacidad" },
   { href: "/cookies", texto: "Cookies" },
 ];
+
+// Reseña de cofinanciación que exigen las bases de Incentivos Impulsa 2026
+// (cláusula DECIMONOVENA.10, págs. 17-18). Texto literal: no se cambia.
+const resena = {
+  titulo:
+    "IA Legal Local: Plataforma de Inteligencia Artificial Confidencial para Despachos de Abogados",
+  texto:
+    "Proyecto desarrollado por inteliAxencia, cofinanciado por el Ayuntamiento de Gijón a través de Gijón Impulsa en el marco del programa Incentivos Impulsa - Subvenciones al Emprendimiento, Innovación y Crecimiento Empresarial 2026 (Línea I, Aceleración de proyectos).",
+};
 ---
 
 <footer class="sobre-indigo">
@@ -67,6 +76,8 @@ const legales = [
         loading="lazy"
         decoding="async"
       />
+      <p class="programa-titulo">{resena.titulo}</p>
+      <p class="programa-texto">{resena.texto}</p>
     </div>
   </div>
   <div class="wrap legal">
@@ -134,6 +145,26 @@ const legales = [
     padding: 20px 16px;
     background: var(--color-blanco);
     border-radius: var(--radius);
+  }
+
+  .programa-titulo,
+  .programa-texto {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .programa-titulo {
+    color: var(--color-indigo);
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-top: 16px;
+    margin-bottom: 6px;
+  }
+
+  .programa-texto {
+    color: var(--color-negro);
+    font-size: 0.82rem;
+    line-height: 1.5;
   }
 
   .programa img {
