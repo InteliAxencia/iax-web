@@ -9,8 +9,13 @@ const enlaces = [
 
 <header>
   <div class="wrap nav">
-    <a class="logo" href="/" aria-label="iAx inteliAxencia, inicio"
-      >iA<span class="x">x</span></a
+    <a class="logo" href="/"
+      ><img
+        src="/img/logo-inteliaxencia.svg"
+        width="300"
+        height="49"
+        alt="inteliAxencia, inicio"
+      /></a
     >
     <details class="nav-menu">
       <summary aria-label="Menú"><span aria-hidden="true">☰</span></summary>
@@ -45,10 +50,25 @@ const enlaces = [
     align-items: center;
     justify-content: space-between;
     height: 64px;
+    /* Por debajo de unos 381 px de pantalla, el logo (300 px) y el botón del
+       menú (unos 41 px) no caben con el margen general. El margen lateral se
+       reduce solo lo necesario, hasta 8 px; en el resto de anchos se
+       mantiene --gutter. Si cambia el tamaño del logo o del botón, hay que
+       revisar el 341. */
+    padding-inline: clamp(8px, calc((100vw - 341px) / 2), var(--gutter));
   }
 
   .nav .logo {
-    color: var(--color-indigo);
+    flex-shrink: 0;
+  }
+
+  .nav .logo img {
+    /* 300 px es el ancho mínimo digital de inteliAxencia en la guía de marca
+       v2.3; no se encoge por debajo. El archivo ya incluye el espacio libre
+       alrededor del logotipo. */
+    display: block;
+    width: 300px;
+    height: auto;
   }
 
   .nav-menu summary {
@@ -115,7 +135,12 @@ const enlaces = [
     background: var(--color-indigo-deep);
   }
 
-  @media (min-width: 821px) {
+  /* Excepción al punto de ruptura de 821px. Con el logo inteliAxencia a
+     300 px, el logo y la fila de enlaces necesitan unos 922 px de pantalla,
+     medidos en WEBIAX-103 con la fuente de respaldo. 960 deja margen para
+     las diferencias de ancho de esa fuente según el sistema. Por debajo, la
+     cabecera usa el menú desplegable. */
+  @media (min-width: 960px) {
     .nav {
       height: 72px;
     }

@@ -15,10 +15,11 @@ si te importaría verlo indexado en un buscador.
 
 ## 1. El proyecto
 
-`iax-web` es el sitio comercial de **iAx (inteliAxencia)**. iAx analiza procesos,
-forma equipos e implementa soluciones de IA y automatización para despachos y
-asesorías del ámbito jurídico y laboral: abogados laboralistas, graduados
-sociales, colegios profesionales y departamentos laborales y de recursos humanos.
+`iax-web` es el sitio comercial de **inteliAxencia** (iAx). inteliAxencia
+analiza procesos, forma equipos e implementa soluciones de IA y automatización
+para despachos y asesorías del ámbito jurídico y laboral: abogados laboralistas,
+graduados sociales, colegios profesionales y departamentos laborales y de
+recursos humanos.
 
 Lo que el sitio transmite es **recuperar tiempo de trabajo**, no vender
 tecnología. Quien lo lee es un profesional del Derecho, no una persona técnica:
@@ -256,7 +257,22 @@ Reglas que no se deducen de los tokens:
   blanco, no cumple contraste. Sobre fondo índigo sí tiene recorrido.
 - El coral nunca como campo de fondo extenso.
 - La `x` del logotipo va en coral. Es la firma visual de la marca.
-- Escritura del nombre: **iAx** e **inteliAxencia**. Nunca IAX, Iax ni iax.
+- Escritura del nombre: **inteliAxencia** e **iAx**. Nunca IAX, Iax ni iax, ni
+  los dos nombres juntos, como en «iAx inteliAxencia».
+- En los textos del sitio, la empresa se nombra **inteliAxencia**. iAx queda
+  para los espacios reducidos: el favicon, los iconos y el `short_name` del
+  manifest. Los nombres de producto que juegan con la marca, como noticiAx, se
+  escriben tal cual. El aviso legal nombra las dos denominaciones porque las
+  protege.
+- El nombre de marca no va en elementos con `text-transform: uppercase`, como
+  `.eyebrow`: se mostraría como INTELIAXENCIA o IAX.
+- Los logotipos salen de los archivos oficiales de la guía de marca y no se
+  escriben con la fuente: `logo-inteliaxencia.svg` (índigo sobre blanco) en la
+  cabecera, y `logo-inteliaxencia-color.svg` (a color, sobre índigo) en el pie.
+  Entran en `public/img/` sin metadatos de editor ni credenciales C2PA, y el
+  dibujo no se modifica.
+- inteliAxencia se muestra a 300 px de ancho como mínimo. Los archivos incluyen
+  su espacio libre como margen.
 
 ---
 

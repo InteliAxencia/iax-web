@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
-/* Tokens de marca iAx. Definirlos aquí genera a la vez las clases de
-   utilidad (bg-indigo, text-coral) y las variables CSS
-   (var(--color-indigo)), así el valor vive en un solo sitio.
-   Referencia: guía de marca v2.2. */
+/* Tokens de marca de inteliAxencia. Definirlos aquí genera a la vez las
+   clases de utilidad (bg-indigo, text-coral) y las variables CSS
+   (var(--color-indigo)), así el valor vive en un solo sitio. Referencia:
+   guía de marca v2.3. */
 
 @theme {
   --color-indigo: #1b0f96;
@@ -139,28 +139,6 @@ a {
   max-width: var(--max-w);
   margin: 0 auto;
   padding: 0 var(--gutter);
-}
-
-/* ==================== LOGO ==================== */
-
-.logo {
-  font-weight: 800;
-  font-size: 1.5rem;
-  letter-spacing: -0.02em;
-  text-decoration: none;
-  line-height: 1;
-}
-
-.logo .x {
-  color: var(--color-coral);
-}
-
-.logo--claim {
-  font-weight: 500;
-  font-size: 0.9rem;
-  letter-spacing: 0;
-  margin-left: 10px;
-  opacity: 0.85;
 }
 
 /* ==================== BOTONES ==================== */

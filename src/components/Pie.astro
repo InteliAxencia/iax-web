@@ -27,9 +27,12 @@ const resena = {
   <div class="wrap foot">
     <div>
       <a class="logo" href="/"
-        >iA<span class="x">x</span><span class="logo--claim"
-          >· inteliAxencia</span
-        ></a
+        ><img
+          src="/img/logo-inteliaxencia-color.svg"
+          width="300"
+          height="49"
+          alt="inteliAxencia, inicio"
+        /></a
       >
       <p>
         Analizamos procesos, formamos equipos e implementamos soluciones de IA
@@ -81,7 +84,7 @@ const resena = {
     </div>
   </div>
   <div class="wrap legal">
-    <span>© 2026 iAx · inteliAxencia. Todos los derechos reservados.</span>
+    <span>© 2026 inteliAxencia. Todos los derechos reservados.</span>
     <span>
       {
         legales.map((e, i) => (
@@ -110,8 +113,22 @@ const resena = {
   }
 
   .foot .logo {
-    color: var(--color-blanco);
-    font-size: 1.7rem;
+    display: block;
+    width: fit-content;
+    /* El archivo lleva a cada lado su espacio libre, 147 de sus 6143.099
+       unidades de ancho. Este margen lo saca hacia el margen lateral de la
+       página para que las letras queden alineadas con el párrafo de debajo;
+       el espacio libre se conserva. */
+    margin-left: calc(-300px * 147 / 6143.099);
+  }
+
+  .foot .logo img {
+    /* 300 px es el ancho mínimo digital de inteliAxencia en la guía de marca
+       v2.3. El archivo ya incluye el espacio libre, y su fondo es el índigo
+       del pie. */
+    display: block;
+    width: 300px;
+    height: auto;
   }
 
   .foot p {
