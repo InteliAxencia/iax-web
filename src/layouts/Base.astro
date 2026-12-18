@@ -16,7 +16,10 @@ const {
 // Direcciones absolutas para Open Graph, sobre el dominio de site.
 const base = Astro.site ?? Astro.url;
 const urlPagina = new URL(Astro.url.pathname, base).href;
-const imagenCompartir = new URL("/img/og-inteliaxencia.png", base).href;
+// LinkedIn guarda la imagen según su dirección y no la vuelve a descargar
+// aunque cambie el archivo. Cada vez que cambie og-inteliaxencia.png, se sube
+// el número de v.
+const imagenCompartir = new URL("/img/og-inteliaxencia.png?v=2", base).href;
 ---
 
 <!doctype html>
